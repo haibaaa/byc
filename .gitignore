@@ -1,0 +1,10 @@
+target/
+
+# Environment
+*.env
+
+.classpath
+.project
+.settings/
+
+.DS_Store.env
